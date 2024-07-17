@@ -1,0 +1,3 @@
+Welcome to the Highlight OS wiki!
+
+We are currently working on it so I don't think you will be reading anything here...
