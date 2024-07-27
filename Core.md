@@ -1,5 +1,7 @@
 # Structure
 ## Prompt
+### Command input
+You can interrupt current buffer by pressing `F1`.
 ### Return codes:
 * `0`  >>  executed successfully
 * `1`  >>  "silent" return code - doesn't show the message
